@@ -67,19 +67,3 @@ cd WiDopTrack
 git lfs pull
 ```
 
-## Read the recordings
-
-Each `.dat` file stores 20.4 s of measured complex baseband samples at 1 MSa/s per channel. The first 20,400,000 samples belong to the reference channel and the next 20,400,000 to the surveillance channel. Each complex sample consists of two little-endian 32-bit floats, I followed by Q.
-
-```python
-from pathlib import Path
-import numpy as np
-
-path = Path("data/iq/sur1/case1.dat")
-n = 20_400_000
-if path.stat().st_size != 2 * n * np.dtype("<c8").itemsize:
-    raise ValueError("Expected 326,400,000 bytes. Check the Git LFS download.")
-
-iq = np.memmap(path, dtype="<c8", mode="r", shape=(2, n))
-reference, surveillance = iq
-```
