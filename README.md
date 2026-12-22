@@ -62,7 +62,7 @@ The six recordings occupy 1.96 GB in total. Install Git LFS and run the followin
 
 ```bash
 git lfs install
-git clone https://github.com/lasso-sustec/WiDopTrack.git
+git clone https://github.com/lasso-sustech/WiDopTrack.git
 cd WiDopTrack
 git lfs pull
 ```
