@@ -2,7 +2,7 @@
 
 This repository provides the dual-channel Wi-Fi I/Q recordings for Case 1 and Case 2 in **Doppler-based Drone Trajectory Reconstruction via Bistatic Wi-Fi Sensing**.
 
-The study reconstructs a drone's horizontal trajectory from bistatic Doppler measurements on three Wi-Fi links. The `data/` directory contains only the six I/Q files, one per link for each flight. The onboard RTK positions used for evaluation in the paper are not included in this release.
+The study reconstructs a drone's horizontal trajectory from bistatic Doppler measurements on three Wi-Fi links. The `data/` directory contains the six I/Q files.
 
 ## Experimental setup
 
