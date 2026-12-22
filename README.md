@@ -28,6 +28,7 @@ The animation shows the time–Doppler spectrograms of the three links on the le
 [Download the Case 1 video (MP4)](https://github.com/meowwwu/WiDopTrack/raw/refs/heads/main/Imgs/animations/case1_trajectory_reconstruction_en.mp4)
 
 Extended Kalman filtering (EKF) and Rauch–Tung–Striebel (RTS) smoothing yield the coarse trajectory (dashed orange). **JointOpt** weights each retained Doppler observation by its reliability and jointly optimizes the control-point positions. The refined trajectory (green) is shown alongside the drone's onboard real-time kinematic (RTK) positioning data (blue).
+For clarity, the animation shows only the EKF–RTS run corresponding to the selected trajectory. In the experiment, EKF–RTS was performed separately for eight candidate initial states, and the smoothed trajectory with the lowest accumulated normalized Doppler error was selected.
 
 ## Doppler ridge recovery
 
